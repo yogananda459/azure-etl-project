@@ -1,0 +1,3 @@
+Example linked service notes (do not store secrets in repo):
+- Use Managed Identity or Service Principal to authenticate to ADLS Gen2
+- Use Key Vault to store storage account key, client secret, and SQL passwords

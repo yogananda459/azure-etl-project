@@ -1,0 +1,31 @@
+{
+  "name": "CopyFromADLSRawToStaging",
+  "properties": {
+    "activities": [
+      {
+        "name": "CopyCSV",
+        "type": "Copy",
+        "inputs": [
+          {
+            "referenceName": "ADLSRawDataset",
+            "type": "DatasetReference"
+          }
+        ],
+        "outputs": [
+          {
+            "referenceName": "ADLSStagingDataset",
+            "type": "DatasetReference"
+          }
+        ],
+        "typeProperties": {
+          "source": {
+            "type": "DelimitedTextSource"
+          },
+          "sink": {
+            "type": "DelimitedTextSink"
+          }
+        }
+      }
+    ]
+  }
+}

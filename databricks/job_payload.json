@@ -1,0 +1,7 @@
+{
+  "run_name": "azure-etl-demo-run",
+  "existing_cluster_id": "<CLUSTER_ID>",
+  "notebook_task": {
+    "notebook_path": "/Repos/<user>/azure-etl-demo/databricks/notebooks/transform.py"
+  }
+}
